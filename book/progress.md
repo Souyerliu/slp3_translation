@@ -22,10 +22,10 @@ description: SLP3 中文翻译各章的当前状态
 | 第 11 章 | Information Retrieval and Retrieval-Augmented Generation | 已上线 |
 | 第 12 章 | Agents | 原文占位（已译） |
 | 第 13 章 | Machine Translation | 已上线 |
-| 第 14 章 | RNNs and LSTMs | 待翻译 |
-| 第 15 章 | Phonetics and Speech Feature Extraction | 待翻译 |
-| 第 16 章 | Automatic Speech Recognition | 待翻译 |
-| 第 17 章 | Text-to-Speech | 待翻译 |
+| 第 14 章 | RNNs and LSTMs | 已上线 |
+| 第 15 章 | Phonetics and Speech Feature Extraction | 已上线 |
+| 第 16 章 | Automatic Speech Recognition | 已上线 |
+| 第 17 章 | Text-to-Speech | 已上线 |
 | 第 18 章 | Sequence Labeling for Parts of Speech and Named Entities | 待翻译 |
 | 第 19 章 | Context-Free Grammars and Constituency Parsing | 待翻译 |
 | 第 20 章 | Dependency Parsing | 待翻译 |
