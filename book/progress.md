@@ -26,15 +26,15 @@ description: SLP3 中文翻译各章的当前状态
 | 第 15 章 | Phonetics and Speech Feature Extraction | 已上线 |
 | 第 16 章 | Automatic Speech Recognition | 已上线 |
 | 第 17 章 | Text-to-Speech | 已上线 |
-| 第 18 章 | Sequence Labeling for Parts of Speech and Named Entities | 待翻译 |
-| 第 19 章 | Context-Free Grammars and Constituency Parsing | 待翻译 |
-| 第 20 章 | Dependency Parsing | 待翻译 |
-| 第 21 章 | Information Extraction: Relations, Events, and Time | 待翻译 |
-| 第 22 章 | Semantic Role Labeling | 待翻译 |
-| 第 23 章 | Lexicons for Sentiment, Affect, and Connotation | 待翻译 |
-| 第 24 章 | Coreference Resolution and Entity Linking | 待翻译 |
-| 第 25 章 | Discourse Coherence | 待翻译 |
-| 第 26 章 | Conversation and its Structure | 待翻译 |
+| 第 18 章 | Sequence Labeling for Parts of Speech and Named Entities | 已上线 |
+| 第 19 章 | Context-Free Grammars and Constituency Parsing | 已上线 |
+| 第 20 章 | Dependency Parsing | 已上线 |
+| 第 21 章 | Information Extraction: Relations, Events, and Time | 已上线 |
+| 第 22 章 | Semantic Role Labeling | 已上线 |
+| 第 23 章 | Lexicons for Sentiment, Affect, and Connotation | 已上线 |
+| 第 24 章 | Coreference Resolution and Entity Linking | 已上线 |
+| 第 25 章 | Discourse Coherence | 已上线 |
+| 第 26 章 | Conversation and its Structure | 已上线（原文为草稿存根）|
 | 附录 A | Hidden Markov Models | 已上线 |
 | 附录 B | Naive Bayes, Text Classification, and Sentiment | 已上线 |
 | 附录 C | Kneser–Ney Smoothing | 已上线 |

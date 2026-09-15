@@ -220,15 +220,119 @@ project:
     - file: book/volume_3.md
       title: 第三卷 标注语言结构
       children:
-        - file: book/volume_3_chapter_18.md
-        - file: book/volume_3_chapter_19.md
-        - file: book/volume_3_chapter_20.md
-        - file: book/volume_3_chapter_21.md
-        - file: book/volume_3_chapter_22.md
-        - file: book/volume_3_chapter_23.md
-        - file: book/volume_3_chapter_24.md
-        - file: book/volume_3_chapter_25.md
-        - file: book/volume_3_chapter_26.md
+        - file: Chapter 18/translations_zh/00_Sequence_Labeling_for_Parts_of_Speech_and_Named_Entities_zh.md
+          title: 第 18 章 词性和命名实体的序列标注
+          children:
+            - file: Chapter 18/translations_zh/01_18.1_Mostly_English_Word_Classes_zh.md
+            - file: Chapter 18/translations_zh/02_18.2_Part-of-Speech_Tagging_zh.md
+            - file: Chapter 18/translations_zh/03_18.3_Named_Entities_and_Named_Entity_Tagging_zh.md
+            - file: Chapter 18/translations_zh/04_18.4_HMM_Part-of-Speech_Tagging_zh.md
+            - file: Chapter 18/translations_zh/05_18.5_Conditional_Random_Fields_CRFs_zh.md
+            - file: Chapter 18/translations_zh/06_18.6_Evaluation_of_Named_Entity_Recognition_zh.md
+            - file: Chapter 18/translations_zh/07_18.7_Further_Details_zh.md
+            - file: Chapter 18/translations_zh/08_18.8_Summary_zh.md
+            - file: Chapter 18/translations_zh/09_Historical_Notes_zh.md
+            - file: Chapter 18/translations_zh/10_Exercises_zh.md
+        - file: Chapter 19/translations_zh/00_Context-Free_Grammars_and_Constituency_Parsing_zh.md
+          title: 第 19 章 上下文无关文法和成分句法分析
+          children:
+            - file: Chapter 19/translations_zh/01_19.1_Constituency_zh.md
+            - file: Chapter 19/translations_zh/02_19.2_Context-Free_Grammars_zh.md
+            - file: Chapter 19/translations_zh/03_19.3_Treebanks_zh.md
+            - file: Chapter 19/translations_zh/04_19.4_Grammar_Equivalence_and_Normal_Form_zh.md
+            - file: Chapter 19/translations_zh/05_19.5_Ambiguity_zh.md
+            - file: Chapter 19/translations_zh/06_19.6_CKY_Parsing_A_Dynamic_Programming_Approach_zh.md
+            - file: Chapter 19/translations_zh/07_19.7_Span-Based_Neural_Constituency_Parsing_zh.md
+            - file: Chapter 19/translations_zh/08_19.8_Evaluating_Parsers_zh.md
+            - file: Chapter 19/translations_zh/09_19.9_Heads_and_Head-Finding_zh.md
+            - file: Chapter 19/translations_zh/10_19.10_Summary_zh.md
+            - file: Chapter 19/translations_zh/11_Historical_Notes_zh.md
+            - file: Chapter 19/translations_zh/12_Exercises_zh.md
+        - file: Chapter 20/translations_zh/00_Dependency_Parsing_zh.md
+          title: 第 20 章 依存句法分析
+          children:
+            - file: Chapter 20/translations_zh/01_20.1_Dependency_Relations_zh.md
+            - file: Chapter 20/translations_zh/02_20.2_Transition-Based_Dependency_Parsing_zh.md
+            - file: Chapter 20/translations_zh/03_20.3_Graph-Based_Dependency_Parsing_zh.md
+            - file: Chapter 20/translations_zh/04_20.4_Evaluation_zh.md
+            - file: Chapter 20/translations_zh/05_20.5_Summary_zh.md
+            - file: Chapter 20/translations_zh/06_Historical_Notes_zh.md
+            - file: Chapter 20/translations_zh/07_Exercises_zh.md
+        - file: Chapter 21/translations_zh/00_Information_Extraction_Relations_Events_and_Time_zh.md
+          title: 第 21 章 信息抽取：关系、事件与时间
+          children:
+            - file: Chapter 21/translations_zh/01_21.1_Relation_Extraction_zh.md
+            - file: Chapter 21/translations_zh/02_21.2_Relation_Extraction_Algorithms_zh.md
+            - file: Chapter 21/translations_zh/03_21.3_Extracting_Events_zh.md
+            - file: Chapter 21/translations_zh/04_21.4_Representing_Time_zh.md
+            - file: Chapter 21/translations_zh/05_21.5_Representing_Aspect_zh.md
+            - file: Chapter 21/translations_zh/06_21.6_Temporally_Annotated_Datasets_TimeBank_zh.md
+            - file: Chapter 21/translations_zh/07_21.7_Automatic_Temporal_Analysis_zh.md
+            - file: Chapter 21/translations_zh/08_21.8_Template_Filling_zh.md
+            - file: Chapter 21/translations_zh/09_21.9_Summary_zh.md
+            - file: Chapter 21/translations_zh/10_Historical_Notes_zh.md
+            - file: Chapter 21/translations_zh/11_Exercises_zh.md
+        - file: Chapter 22/translations_zh/00_Semantic_Role_Labeling_zh.md
+          title: 第 22 章 语义角色标注
+          children:
+            - file: Chapter 22/translations_zh/01_22.1_Semantic_Roles_zh.md
+            - file: Chapter 22/translations_zh/02_22.2_Diathesis_Alternations_zh.md
+            - file: Chapter 22/translations_zh/03_22.3_Semantic_Roles_Problems_with_Thematic_Roles_zh.md
+            - file: Chapter 22/translations_zh/04_22.4_The_Proposition_Bank_zh.md
+            - file: Chapter 22/translations_zh/05_22.5_FrameNet_zh.md
+            - file: Chapter 22/translations_zh/06_22.6_Semantic_Role_Labeling_zh.md
+            - file: Chapter 22/translations_zh/07_22.7_Selectional_Restrictions_zh.md
+            - file: Chapter 22/translations_zh/08_22.8_Primitive_Decomposition_of_Predicates_zh.md
+            - file: Chapter 22/translations_zh/09_22.9_Summary_zh.md
+            - file: Chapter 22/translations_zh/10_Historical_Notes_zh.md
+            - file: Chapter 22/translations_zh/11_Exercises_zh.md
+        - file: Chapter 23/translations_zh/00_Lexicons_for_Sentiment_Affect_and_Connotation_zh.md
+          title: 第 23 章 情感、情绪与内涵词典
+          children:
+            - file: Chapter 23/translations_zh/01_23.1_Defining_Emotion_zh.md
+            - file: Chapter 23/translations_zh/02_23.2_Available_Sentiment_and_Affect_Lexicons_zh.md
+            - file: Chapter 23/translations_zh/03_23.3_Creating_Affect_Lexicons_by_Human_Labeling_zh.md
+            - file: Chapter 23/translations_zh/04_23.4_Semi-supervised_Induction_of_Affect_Lexicons_zh.md
+            - file: Chapter 23/translations_zh/05_23.5_Supervised_Learning_of_Word_Sentiment_zh.md
+            - file: Chapter 23/translations_zh/06_23.6_Using_Lexicons_for_Sentiment_Recognition_zh.md
+            - file: Chapter 23/translations_zh/07_23.7_Using_Lexicons_for_Affect_Recognition_zh.md
+            - file: Chapter 23/translations_zh/08_23.8_Lexicon-based_methods_for_Entity-Centric_Affect_zh.md
+            - file: Chapter 23/translations_zh/09_23.9_Connotation_Frames_zh.md
+            - file: Chapter 23/translations_zh/10_23.10_Summary_zh.md
+            - file: Chapter 23/translations_zh/11_Historical_Notes_zh.md
+            - file: Chapter 23/translations_zh/12_Exercises_zh.md
+        - file: Chapter 24/translations_zh/00_Coreference_Resolution_and_Entity_Linking_zh.md
+          title: 第 24 章 指代消解与实体链接
+          children:
+            - file: Chapter 24/translations_zh/01_24.1_Coreference_Phenomena_Linguistic_Background_zh.md
+            - file: Chapter 24/translations_zh/02_24.2_Coreference_Tasks_and_Datasets_zh.md
+            - file: Chapter 24/translations_zh/03_24.3_Mention_Detection_zh.md
+            - file: Chapter 24/translations_zh/04_24.4_Architectures_for_Coreference_Algorithms_zh.md
+            - file: Chapter 24/translations_zh/05_24.5_Classifiers_using_hand-built_features_zh.md
+            - file: Chapter 24/translations_zh/06_24.6_A_neural_mention-ranking_algorithm_zh.md
+            - file: Chapter 24/translations_zh/07_24.7_Entity_Linking_zh.md
+            - file: Chapter 24/translations_zh/08_24.8_Evaluation_of_Coreference_Resolution_zh.md
+            - file: Chapter 24/translations_zh/09_24.9_Winograd_Schema_problems_zh.md
+            - file: Chapter 24/translations_zh/10_24.10_Gender_Bias_in_Coreference_zh.md
+            - file: Chapter 24/translations_zh/11_24.11_Summary_zh.md
+            - file: Chapter 24/translations_zh/12_Historical_Notes_zh.md
+            - file: Chapter 24/translations_zh/13_Exercises_zh.md
+        - file: Chapter 25/translations_zh/00_Discourse_Coherence_zh.md
+          title: 第 25 章 篇章连贯
+          children:
+            - file: Chapter 25/translations_zh/01_25.1_Coherence_Relations_zh.md
+            - file: Chapter 25/translations_zh/02_25.2_Discourse_Structure_Parsing_zh.md
+            - file: Chapter 25/translations_zh/03_25.3_Centering_and_Entity-Based_Coherence_zh.md
+            - file: Chapter 25/translations_zh/04_25.4_Representation_learning_models_for_local_coherence_zh.md
+            - file: Chapter 25/translations_zh/05_25.5_Global_Coherence_zh.md
+            - file: Chapter 25/translations_zh/06_25.6_Summary_zh.md
+            - file: Chapter 25/translations_zh/07_Historical_Notes_zh.md
+            - file: Chapter 25/translations_zh/08_Exercises_zh.md
+        - file: Chapter 26/translations_zh/00_Conversation_and_its_Structure_zh.md
+          title: 第 26 章 对话及其结构
+          children:
+            - file: Chapter 26/translations_zh/01_26.1_Properties_of_Human_Conversation_zh.md
+            - file: Chapter 26/translations_zh/02_26.2_Dialog_Acts_and_Corpora_zh.md
     - file: Appendix A/translations_zh/00_Hidden_Markov_Models_zh.md
       title: 附录 A 隐马尔可夫模型
       children:
