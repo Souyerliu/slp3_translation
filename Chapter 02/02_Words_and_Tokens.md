@@ -46,7 +46,7 @@ For example, while orthographically I’m is one word, grammatically it function
 
 The distinctions get even harder to make once we start to think about other languages. For example the writing systems of languages like Chinese, Japanese, and Thai simply don’t have orthographic words at all! That is, they don’t use spaces to mark potential word-boundaries. In Chinese, for example, words are composed of characters (called hanzi in Chinese). Each character generally represents a single unit of meaning (called a morpheme, introduced below) and is pronounceable as a single syllable. Words are roughly between 1.5 and 1.9 characters long on average, depending on how you measure. But since Chinese has no orthographic words, deciding what counts as a word in Chinese is complex. For example, consider the following sentence:
 
-(2.1) 姚明进入总决赛 yao m ´ ´ıng j\`ın ru z \` ong ju ˇ e s ´ ai\` “Yao Ming reaches the finals”
+(2.1) 姚明进入总决赛 yáo míng jìn rù zǒng jué sài “Yao Ming reaches the finals”
 
 As Chen et al. (2017b) point out, this could be treated as 3 words (a definition of words called the ‘Chinese Treebank’ definition, in which Chinese names (family name followed by personal names) are treated as a single word):
 
