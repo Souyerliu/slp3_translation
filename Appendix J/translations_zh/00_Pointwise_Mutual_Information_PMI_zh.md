@@ -42,7 +42,7 @@ $$
 
 原始矩阵如下：
 
-<table><tr><th></th><th>aardvark</th><th>computer</th><th>data</th><th>result</th><th>pie</th><th>sugar</th><th>…</th></tr><tr><td>cherry</td><td>0</td><td>2</td><td>8</td><td>9</td><td>442</td><td>25</td><td>…</td></tr><tr><td>strawberry</td><td>0</td><td>0</td><td>0</td><td>1</td><td>60</td><td>19</td><td>…</td></tr><tr><td>digital</td><td>0</td><td>1670</td><td>1683</td><td>85</td><td>5</td><td>4</td><td>…</td></tr><tr><td>information</td><td>0</td><td>3325</td><td>3982</td><td>378</td><td>5</td><td>13</td><td>…</td></tr></table>
+<table><tr><th></th><th>aardvark</th><th>computer</th><th>data</th><th>result</th><th>pie</th><th>sugar</th><th>…</th></tr><tr><td>cherry</td><td>0</td><td>2</td><td>8</td><td>9</td><td>442</td><td>25</td><td>…</td></tr><tr><td>strawberry</td><td>0</td><td>0</td><td>0</td><td>1</td><td>60</td><td>19</td><td>…</td></tr><tr style="outline: 2px solid #d32f2f;"><td>digital</td><td>0</td><td>1670</td><td>1683</td><td>85</td><td>5</td><td>4</td><td>…</td></tr><tr><td>information</td><td>0</td><td>3325</td><td>3982</td><td>378</td><td>5</td><td>13</td><td>…</td></tr></table>
 
 **图 J.1　维基百科语料库中四个词的共现向量，这里展示其中六个维度（为教学目的而手工选取）。图中以红色框出 *digital* 的向量。真实向量会有多得多的维度，因而也稀疏得多，即绝大多数维度上的值都为零。**
 
