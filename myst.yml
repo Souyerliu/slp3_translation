@@ -34,7 +34,7 @@ project:
     - "Chapter 10/sections/**"
 
 site:
-  template: book-theme
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
   title: SLP3 中文翻译
   options:
     folders: true
